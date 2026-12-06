@@ -9,6 +9,13 @@
   "breaking_news": [
     {
       "date": "Dec 06, 2026",
+      "text": "US military probes possible friendly fire in F-16 crash near Strait of Hormuz",
+      "source": "Middle East Monitor",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPanVYeENSYzhQcGVpSFdNVVcxN3paMlgzR2hwWFp2bXVQZDFXa1VNV1ZGLUJ4TDU1OE9FWG1nT19qajVfTDdvVHNnTUJrajJwZ0hMbGhrQzJKTGZheFdTejQ0dFBybkNVZGRMVUk3dFl1MkN0UHgtdU9NY0lxVGNfYmd5aVQ4T0VJMlBNbG5qOS1uVDd0M0NvQlpla2sxUzB5VUU2YzE2aFY4eGlWb1l0cmpmdFY4MFhtdk40ZTBB0gHDAUFVX3lxTE5zOTBvMWZuOHBJckNmZDl2bXlvM0ZQR3NEMk1OY05NT0pBYkNqYmZydU5pdUJJbzRDQU5IRzVneXhFTGsyRWxmb3pyUDFfeThzcGJWb1c4ZEJHZkRxQUVvYXYxcGx1VTFxdGVRcGNXWXRCZzdyV25qUlhRXzdOTm54VU1oazgzT0VYQkJmNVBIWEVYNTM0ZXR0OGlnYUtxM3BnZXBwUlJGVTBqdzlycHhRMVBIS3lNS0h6MmY0MjhncGdHQQ?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Dec 06, 2026",
       "text": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
@@ -85,13 +92,6 @@
       "hot": false
     },
     {
-      "date": "Dec 04, 2026",
-      "text": "Iran war updates: Iran insists on peaceful resolution to war",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5",
-      "hot": false
-    },
-    {
       "date": "Nov 28, 2026",
       "text": "Iran war could shatter rising expectations of surplus oil supply in coming months",
       "source": "CNBC",
@@ -99,17 +99,17 @@
       "hot": false
     },
     {
+      "date": "Nov 20, 2026",
+      "text": "Lebanon: a ceasefire without peace",
+      "source": "The International Institute for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGoxaDdCWmJabHNZZUZXTWItcS1wR2FINTVPUzJRaWlzdmozRldsaUNwRzlEV3lLRlFEQjBUbUxjQkJpRXJIN01oMVB1aURSdlFwT3o4ZXVSMEMxUHZQc3dCdU1qbmV0S1NjT1pqaXZQdzhCU1JXX1ZGaEhZYWNCQWdqc3BCSTkzWmZBMkZCUkc3V3JRUXd5VFJlZw?oc=5",
+      "hot": false
+    },
+    {
       "date": "Nov 16, 2026",
       "text": "US sending 3rd aircraft carrier, more troops to Middle East",
       "source": "アラブニュース",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnROUzZZMGFDSUtnVk9OamxjZnJDdGFUX3FLdmI2UnVCQUo0VmlXZHJzN3pOQTVnMkZNaTAyRjhPbzQ2RHg5MHRldEx0azV5dTdwbEtPSGowdkg5aThhaTdlZmJyVS02ZmstM3ktamZmbWpNZ1lqbmp4bkNxa2p0dkx5ajNWWXJvbW5jRDVINmFKQWFjNUZLcWZkdU9Cb3lJenE4NWZmU3U?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Nov 09, 2026",
-      "text": "Will the US and Iran return to war?",
-      "source": "Chatham House",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PSndWMWMtWmk4M3ZKVmdaVmM3S3BCZE43bnBaTXQtY1FMQnBoOTVOY3VDcWxKVEhaRG01V2lmdi11WElFdHRvOXR4SzVXcVJHaTRLUmtPR0x1bFl2RUlvNG45cG5jLXAycG5UbjZXbXZwdw?oc=5",
       "hot": false
     }
   ],

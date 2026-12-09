@@ -8,6 +8,41 @@
   },
   "breaking_news": [
     {
+      "date": "Dec 09, 2026",
+      "text": "Iran Update, December 8, 2026",
+      "source": "Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3dpRGhEaDhINVRlaDZvTjQtTllqZkxxR2JiYmtSVWpGTUV1cF94Q1pKX3RqblNsU2NpdFJSTW9iNi1BMmlYRF9hZXkwclItRnhOdDJaZmtES0o2Z3dGWTZfeTJrS09vMWFuRDVkMGhBR1NtcEtWWW9fdDdSOG82SnhtbXk?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Dec 09, 2026",
+      "text": "Iran war live: Khamenei warns of US attempts to sow discord among Iranians",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb3F1MjhKeVl0NW40UUdtMU5VODU5TndzcHcwM1R1N0t6dkJnamd1cDhTUFIxY1RMcTk0d2dyYjdfVTdBekdIUmFqc2twTW5tMENkV1c2Y3JHSFB4aW45ZTRCUmN4RHkybEhFdXBjTHlKYmhMVnM4cWppdDUxMUZQRDBBY0xYS0lRLU9Ielh3RGNMbExaV1RQbFRWRHI3VWtNcFRyOGVqaWp3R2V6U2pQTkdBS3lOQjZoNGdWWjln0gHDAUFVX3lxTFAtdW5obFpvNTRjLWRSZm9hbDE3MVM5SERyb0JuczVPbzk2TmJHVmRrS0F0Q0dMcFJINGIyM3ZjTkpSYTlDSmdkRkFDQWxYV1MxOGMzWkpoa0VpdjhFaVdFZ1A5Qm9WSHZ0LWlNMWNfMW1YYlVwdHRWdF9ZWHdlbWlwTmluNTBMUGo0WnBaREpKaEY0STM1TFVkSzUxUmZVMU9kaFZ4SnhkcnA3RFlxMWJjaWI1WDhEc2ZsSDE3T19RQkdYcw?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Dec 09, 2026",
+      "text": "Oil little changed as US stock builds offset Hormuz shipping risks",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Dec 09, 2026",
+      "text": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEtqMlhheURWMnZSaVEtZ3lKNHloQmVDUjJYSnNKQjB6SXZPT0JsWDE0a1hLdldYTGtPRG40UGVtcjF4TXJvQlp4Z2o3bTk1MGNSUzVJUndZWmdnOEgzSTM3UUJxRlllLTVWNksyWWs2SUVfdHBIMmttZUk3X2pPQy1pVGZpNlZQaDVvdHdYSURtRms2YUtoN1dNVFB3bEk0TTkwUVY3U3hXWDdUM3RCZDNLLW9KTXZ3WUhMTzZuSTNlMlRzdFY4blFkMlB4TGJBdDM2Zi11U2lobFJw?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Dec 08, 2026",
+      "text": "A Look at Iran’s Kharg Island and Energy Sector",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHlkMUhxMm9oc192ZkZuZWZWSW1NSTE0LUpjZlU3T1dsNmF1U3pWTFhjRlRCTEgtUlpuMnUxbUQ5X056c05uZDQyUnlkYVlMU1d5UlE1QkFRb25OamFPUW1RYUE5Z2lDTTFBSnY5aERBT0NwbnRHX0V2UGNWd3pqQ2FsQUpSUQ?oc=5",
+      "hot": false
+    },
+    {
       "date": "Dec 08, 2026",
       "text": "Iran war updates: US unveils new sanctions on Iran",
       "source": "Al Jazeera",
@@ -64,41 +99,6 @@
       "hot": false
     },
     {
-      "date": "Dec 07, 2026",
-      "text": "Why oil prices have plunged 20% while the Strait of Hormuz is still blocked",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3JmTHM2TFlmS0sybGY1aXZhNGpnR0dNXzFmUl9XX3VDZVNFVnRRUmdwZ3lSU0haV1QtTE5qUlZrSjcwcFV2SDczaktuTnBfRHQ5ZTVMTl9PWGxMejEyTFgyYi1WaEZaTDFlaC1TZGU1djNJanJWSVlzLUdabmc1Qzc5MWVzQTVVMHI1NmUtUUdPQ2R5SGc?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Dec 07, 2026",
-      "text": "Top US commander asks what ‘victory’ in Iran looks like, underscoring confusion over Trump’s strategy",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0ya3JWVUN0Mnk3RUlnZXFCdVJBTkE3RUVubmFmdlkyMGE0TEdrMzIzM291bXZ0N2hLbWRmVjF4RFJSeWJqbW9MWXE1LS1fZkFIa0NBSHZzcklieHdxTlB6ZFBfcHAzUUxJcFVnMnFxb09lbE5ZRUFtX0dKSQ?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Dec 07, 2026",
-      "text": "The New York Times. . Since the Iran-backed Houthis took control of the Bab al-Mandab Strait, every trip out to sea has become a gamble for Yemeni fishermen who have made a living ",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRC1oY0w4ZmZWNDR4amxYdXFMR19ISTFnN0JjTWJxajAwTlY1ZTBIMDl4SEpYUjFuVVMtb1djWEItLXdFNHZEeW1xMzdkTlllYkhTNHBOVGNocHlWZmZBSXQyTzBYUFdaR1lUdllISXh4eFBiZ0lxQTQ1TlBRZjNMeXYybFBFb0YxMlhLUjZXaDBncUg1UHlYT2ZWa3FfWHM2NEJjUndyckZSNkVpcmtYZWtXUFc2YUlsNEs4QnVSaGpVSGh0TkhVX09CWEtzUThzak9FeQ?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Dec 06, 2026",
-      "text": "Iran Update, December 6, 2026",
-      "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVplVV81S3l0UDAtdTdmbkREdFM5Z3ZiTC1ib0kzQ1BBRDhRSlpicEJIcm1WRk5aOWpHMklWRjcteW1ROVlUQmJJM3JfMWV0YkNjUERTSVJ5RWxJakJ6UGp2cmFSZ05CaHFVcEI2aDdjcVd5UGFsNFczbTItajFDZG11c08?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Dec 05, 2026",
-      "text": "A Look at Iran’s Kharg Island and Energy Sector",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHlkMUhxMm9oc192ZkZuZWZWSW1NSTE0LUpjZlU3T1dsNmF1U3pWTFhjRlRCTEgtUlpuMnUxbUQ5X056c05uZDQyUnlkYVlMU1d5UlE1QkFRb25OamFPUW1RYUE5Z2lDTTFBSnY5aERBT0NwbnRHX0V2UGNWd3pqQ2FsQUpSUQ?oc=5",
-      "hot": false
-    },
-    {
       "date": "Dec 05, 2026",
       "text": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
       "source": "Al Jazeera",
@@ -106,10 +106,10 @@
       "hot": false
     },
     {
-      "date": "Nov 16, 2026",
-      "text": "US sending 3rd aircraft carrier, more troops to Middle East",
-      "source": "アラブニュース",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnROUzZZMGFDSUtnVk9OamxjZnJDdGFUX3FLdmI2UnVCQUo0VmlXZHJzN3pOQTVnMkZNaTAyRjhPbzQ2RHg5MHRldEx0azV5dTdwbEtPSGowdkg5aThhaTdlZmJyVS02ZmstM3ktamZmbWpNZ1lqbmp4bkNxa2p0dkx5ajNWWXJvbW5jRDVINmFKQWFjNUZLcWZkdU9Cb3lJenE4NWZmU3U?oc=5",
+      "date": "Nov 23, 2026",
+      "text": "USNI News Fleet and Marine Tracker: Nov. 23, 2026",
+      "source": "USNI News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN2tjUVU4RFFBTExiX3pHMnNJdWg0U2ZJdnBNeUZsT0NXdXU3V3RZSzhfYWZTZUtIMV9TTjdXRGJpUmxoVklzeDR6WEI1d3B3QXZkdHdpY2N6d2JON0w4NXNiVGhzYzd1OE13SU02OTlGaTJkajNmMU8yZ18xeERRZ2txVTJaQQ?oc=5",
       "hot": false
     }
   ],

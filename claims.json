@@ -8,6 +8,20 @@
   },
   "breaking_news": [
     {
+      "date": "Dec 17, 2026",
+      "text": "Iran war live: Oil prices extend gains on Hormuz tanker attacks",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2tfQWI1OXA5MEd5SnZ0dFY4RHZZUFpEajVGMFJFaDlTbXpGZHgxZG9ZcHB5Skd2cExQbk9oalFUZ21FU3FUcEh4TVA5XzdNU0NqRE1GWVVucjl2RXl1UnIyUWtmbDNPa1E5dDM2X0I4U1dGdHhRdW5acDVHTG9VSEViRFBoWlN6c0ZMelNOMVc2c2FNcUhHb3JNSnd2d25ucjhmcUkteWZDY3k5RndoU18yWF9SUUVLcHhtY2JR0gHDAUFVX3lxTE1YU0NwdTh5WUNSVXpsWFN4SkxRamkyR2J5THI4cEtMWjlrMzdvektuTkI0QnhTd3A2Vlc3YVJkWkF2VUJwdVRsSjFWNmdjV0g1bkZ1MF91V2NnR3d2Sk1SU2FGVTdFNFI4VURvMjBUa0VMdzQ5Q2ZqQ2Y1U1Q4cFV1dndVUnF2a2hUVDdSbFI3V1dpWFB6djFhdGVnTFFVWFhhMmRfZHRRM1pEa1lBNWpSTFlwYjZYNUF6ZUVZYUM1TDNjaw?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Dec 17, 2026",
+      "text": "Iran widens attacks on shipping as regional oil exports prove resilient",
+      "source": "Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OFJXcERJalF6RUpCZ05CTEkxaklfbUpZM2d3SUtTVkdueW41Ty1OeEhpRWVOUFR5bFpQNmJUV0V6Skludm9USXlENl9IZmNIT3c?oc=5",
+      "hot": false
+    },
+    {
       "date": "Dec 16, 2026",
       "text": "Iran war updates: Tanker hit, sinks off Djibouti; Saudi power plant struck",
       "source": "Al Jazeera",
@@ -71,20 +85,6 @@
       "hot": false
     },
     {
-      "date": "Dec 15, 2026",
-      "text": "Iran Update, December 14, 2026",
-      "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaEpPNlNhTDdRV1R5YkFUcjRoT29YN0p2MWR2N3JRaEJOOU8wNEhiNmRWa3JEQU5nMDVJeS1MNnAwZHZuWTZmeExiNjJBUjhSQ0pYekpHRzRRNXZLNmR1cGtIMnA1TVloeXU0V2EyWnBHMGNnSktaWjhJMXBzM1NNZnZ1TEJZZw?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Dec 15, 2026",
-      "text": "Supertanker rates topped $1 million a day in 2026. Shipping's war-driven chaos isn't over yet",
-      "source": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXlJbFUtV0NFVzFUdHpNLVMzZGZfZE5MMFFxOUpiejlOS0t6XzYweGtPVEFJelNkcGMxUEZlYktVcW1FVEhoMnpNYWRHVHpaa3hSY0RWekk3bXNUMFVXNS1FejNQYzFENE5WWWF3V2tOcjB5M1BaWUlldVFWU2dpYm5ab1Z4WU1zbGZoYmJ0QVBKZw?oc=5",
-      "hot": false
-    },
-    {
       "date": "Dec 14, 2026",
       "text": "Trump says G20 summit is focusing on 'mostly peace' as he announces new Ukraine ceasefire",
       "source": "The National",
@@ -92,17 +92,10 @@
       "hot": false
     },
     {
-      "date": "Dec 13, 2026",
-      "text": "Prospects for Iranian missile and UAV capabilities after US–Israeli strikes",
-      "source": "The International Institute for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFc4LUxNRDBDNlJ2ZzZKREw4bTRwa0hTeUcwUFo1dXVnaDg4amU5QVk5bHZBcjk1WkRlVGdLaEtjb3NQcVdFQ3dWVXNkak1FWXRnRHVMUzVmTzBqWDBXZGZyMHdIR3pQVmMwbW9lX1dWSlY5MlJrWGRrQmc1Nm5HYUxVRVl1clZpTUo3WTU4SEc2YUV4OURMSkFtZGNTcTYyd1NZV2Y1OHg2YUZQd1pEbw?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Nov 25, 2026",
-      "text": "Morale Day Aboard USS Boxer",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxUlZjQVM3UVVvS1c2cGdUc1M1aEJUcnVaWm9DQXBuX2k5dlJvczh3QVBkYXdBYnpkejRTeFlkS1lYSjJ0VHA3S1BJWXhMdlVCdWNzd0FTY0lJb3hQV0dKRkxSWlVSLWVhQVh4NUFkSlV2WEd1MXc?oc=5",
+      "date": "Dec 14, 2026",
+      "text": "Israel Halts Iran Strikes After Trump Claims Progress Toward Nuclear Talks, Officials Say",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VFhYMWdHNzZoZ09mWVRRV1hrTFR3NHJyb3BqMEhvTlpac0M0cXpSWnk5anVfd0xEdUpmX3hYUXV5V3ZVZVlQdkpMSVNHWi1mWUtETTZDSTh4amEzLTY3U2FkdUoxS3JUMWg5TGxUbllNQ2R1X25wQzczVmF1QQ?oc=5",
       "hot": false
     },
     {
@@ -110,6 +103,13 @@
       "text": "How would a US Ground operation on Kharg Island occur?",
       "source": "Universidad de Navarra",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdVJicFJTNlVRMF9vRlV2STEwbXpXU2RUb3FfOU14ay1LY3RnMy1ySmM5RkNWT1NyUDgyRl9XVEZXQWR0MTQ3S2lzMUxiQ043WmtBUmNVemF5NndDbHp6ZUdCbVZMSnNWMFhKZmVWdlR0MTFSMzltdDFuQkFqN2tsZmNKR1F3d3FkcXBaZWozUEpiSGlpZ2ZUXw?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Jul 05, 2026",
+      "text": "USS Boxer amphibious group with Pendleton Marines arrives in Middle East",
+      "source": "Times of San Diego",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTRFNE45WnJUSm5kcGR4T1d6N1h1MWhpU2JtcVJpUFM2QlQtal90dGRKQ3V3WWxuT1huZk5hY1BCcnVoVzVRamhqUExpaUEwWkd1cjJOSHp2RW9XZ2VIQWxJMDFHYWJjcElXd1dWUl85WTF3MjhUN1lTNG1sMFpkbk9yMlVQMmMtRW9BWmtzSG9idGhWT2Z2RlJXVDV1Ui0xX2VsSkNZakxoVEI3c0lLUEJR?oc=5",
       "hot": false
     }
   ],

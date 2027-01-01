@@ -9,9 +9,30 @@
   "breaking_news": [
     {
       "date": "Jan 01, 2027",
+      "text": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
+      "source": "Middle East Monitor",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUGlISmRTSUZUM09RblpQOUZoTTZiaDlxZDVBbTd6d2NJOGR3bUZNemw0cmp4WDh3R1VMVElsUFdIdUswUVE1TGZfRjVDWmZUOEdzanhJX2dNWlBlOExXUUgzcDk4blpFVTdTc0d5dGRxV2w0UllZeVpERVRYaEFUNElEdlBHS1FGOF9BVUtLYjEzMzNLazF5Nm9xSHB5Uy1XZnI3emRVQzdQaXAwNzlwSlZfRHVEQmV0VjA3VldKUGpOVXpyYXc4bGUtQVBuQdIB0wFBVV95cUxOdUw0RUFyY3BLZ294OVZ4cDZ1WUhTY2p2RldfTnlhaVphNFhYT0drSTlwWWxlS0NNRUNkNDFocDF3a1lrU2RyRTBMTUM2Y1BSVDQwbXA3X1lBaUZ4NlRaUV8zZ3lSRmxPb2FhckR6ekM4dVN0UnZoWUFINzNScThma3ljeEZrdy1CQWw4YkQ5ZUVOUlpiUkFlZUR0alh1d1YxWVExM2hpdk1ESEZIOE5GU2pCSWl0V2pXRGdseGk2cmktU3Z2SVIwNkJmSHZXNE43Y0xB?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Jan 01, 2027",
+      "text": "Trump Says Iran is ‘Misbehaving’ as US Denies New Year Strikes",
+      "source": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc29UODBZaFFqOHVzYm53N2dkWHVVWVgzQ3FZTk9ueFQ3OGhTdTlKUTFmMUR1X2RpOG1wY0g1V1hkTWZHNDlzZXBKNTVaY0E4TzZac1ZuWGgxdElQa05vZnJWQ1hzQjc1bU5tNzNJVkVISDlmbUswenR6SVlJWjBQRkN2U2l1YWtNaUJpbFdULVlpSk91N181alFR?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Jan 01, 2027",
       "text": "Trump warns that Iran is ‘misbehaving’ as he mulls renewed military action",
       "source": "CNN",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50dmw4WjA5a0ZiUk5PLVNJVWNVMjY3SS1iOWhlMkNPWkdoVXpCN0swdlhPWmx3VC1QaGVsazd1UjJBZHk1MTIzd0dSMk1mNXc4UW9QTDNJLTZmdWlpNFJZN3lOVkNEYkg3MElhM2Y0cU5lZw?oc=5",
+      "hot": false
+    },
+    {
+      "date": "Dec 31, 2026",
+      "text": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjRzQjlYNThwcnVlT3FXS2dDREp5b1JZczE2VFNJR1lzYjlGTXFjbkFtbXlucldzYWZWN1RvWXZHY2hTeDRtQjlxbEtWZTVjdkpWY0VGek1KMGRWZHkyRXZJc2lkeWRQOEp5aWN0c2RnX2lrQ21PMHZvMmhORXU5a1ZPa19TSVJMSDVkNnRIM0NqelBoS0Y4WFJKU1F2QQ?oc=5",
       "hot": false
     },
     {
@@ -71,38 +92,17 @@
       "hot": false
     },
     {
-      "date": "Dec 31, 2026",
-      "text": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRGg3TklYaXdsWU51U0lkMTlkTWlOdWNZejNsWVdpcExjWGgtMEFNY0tfRlJlcENTTm9CWWpndGZkNXFVVk9oeU1zNXpBbTVnRkJraHVZODhRYWFWZGZnSF9WdFRQc3ByZV9QVW1qUVY3REhL0gF6QVVfeXFMT0RrckJKcS1ycGE3eGx4NnpTeDVlSlVOSUY4czJIaFh1R0VxZVdINnFVS0FmcWt2UXBQalVXTG5LYkhTRFVzbUhuRm1hMEhrRlZuSEw0LXFfNmlfZzRxSS1xREdrbTVTbzZZeGFBNUo4bUd0SDJ3bS0zUWc?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Dec 31, 2026",
-      "text": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
-      "source": "The Jerusalem Post",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxLWp6QnNVOXRlVHBmSGJTLUtxbXRGd3lhdS1ORXYyQUt6Yl9iZHpHTS1HanQwTmM4MktOblExVjNWSEVwbHZCZmt5M1hsZFFrSm9laG1EdTBBZUUx?oc=5",
-      "hot": false
-    },
-    {
-      "date": "Dec 31, 2026",
-      "text": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
-      "hot": false
-    },
-    {
       "date": "Dec 30, 2026",
-      "text": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026",
-      "source": "WWD",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUpwcnplZUt5RHlSUU5KMFJ3Q1JFLVhpX2hrT0J1Z2JXdjRPaVIxeXNqOFI5YXRuWDRxT21DWjNJQ3dGRzJEdndSNGZfVmZCbUFaTkZ3bTN4cy11MkFvajRkRlUydDN2a1NpRm52V2tDTG1QQ1cxYnlFS1RCWVc3SjItb0RjZXp5UEl6eVhSekczaWhjY0g1WV8zLVpIVEVfS0lsZlZaQU1qYTJTeU01QnZsQXJwZFBhaWc?oc=5",
+      "text": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
       "hot": false
     },
     {
       "date": "Dec 29, 2026",
       "text": "USS Boxer, 11th MEU Conduct Routine Operations",
       "source": "U.S. Central Command (.mil)",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ycFMxdkNBamlQODlndTdESmxsc2otUU0xb0JQclZXOS1xSFlzSDNvb2lZY18zdEszd0IyNVZnZ0d5RWRQOHN5U2MzX3Z6YTRMMlpGVW92WEtVaDgtdDMtbjZKOEMtRHFz?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5UmpQR2ZZRlp1VnhrZ2syeHl2cllkUXRRSkgwNTh6Tjg5aW5ybU1BUjV3ZXFITl8zdnNkVkhwS2NSWE5CZXowdXVaM0pod085emVXWlVhUFhyamJZc0VXMXN5d3N2My10?oc=5",
       "hot": false
     },
     {
